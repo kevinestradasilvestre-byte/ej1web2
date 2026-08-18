@@ -1,0 +1,36 @@
+body{
+    background-color: aquamarine;
+}
+h1{
+    background-color: azure;
+    color: red;
+}
+p{
+    background-color: yellow;
+    color: orange;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+p.medio{
+    text-align: center;
+    background-color: yellow;
+    color: black;
+    font-family: Impact;
+}
+p.arriba{
+    text-align: center;
+    background-color: red;
+    color: black;
+    font-family: Arial;
+}
+p.abajo{
+    text-align: center;
+    background-color: green;
+    color: black;
+    font-family: Impact;
+}
+#rosa{
+    background-color: pink;
+}
